@@ -115,11 +115,11 @@ II – Receitas de Capital – 2.
 § 3º - O terceiro dígito, denominado Espécie, possibilita uma qualificação mais detalhada dos fatos geradores dos ingressos de tais recursos.
 § 4º - O Desdobramento, quarto ao sétimo dígito, tem o objetivo de identificar as particularidades de cada receita.
 § 5º - O Tipo, oitavo dígito, tem a finalidade de identificar o tipo de arrecadação a que se refere aquela natureza, sendo:
-I – ―0‖, quando se tratar de natureza de receita não valorizável ou agregadora;
-II – ―1‖, quando se tratar da arrecadação Principal da Receita;
-III – ―2‖, quando se tratar de Multas e Juros de Mora da respectiva receita;
-IV – ―3‖, quando se tratar de dívida Ativa da Respectiva receita; e
-V – ―4‖, quando se tratar de Multas e Juros de Mora da Dívida Ativa da respectiva receita.
+I – “0”, quando se tratar de natureza de receita não valorizável ou agregadora;
+II – “1”, quando se tratar da arrecadação Principal da Receita;
+III – “2”, quando se tratar de Multas e Juros de Mora da respectiva receita;
+IV – “3”, quando se tratar de dívida Ativa da Respectiva receita; e
+V – “4”, quando se tratar de Multas e Juros de Mora da Dívida Ativa da respectiva receita.
 Art. 10 – A despesa orçamentária Será discriminada por:
 I – Órgão Orçamentário;
 II – Unidade Orçamentária;
