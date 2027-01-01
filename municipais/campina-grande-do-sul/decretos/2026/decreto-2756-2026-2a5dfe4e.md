@@ -44,7 +44,7 @@ Inexigibilidade de Licitação nº 09/2026
 Eu, INES BALDO FURTADO BORGES, Diretora-Presidente da
 Previdência Social do Município de Campina Grande do Sul –
 PREVICAMP, no exercício de minhas atribuições legais, com
-fundamento nos arts. 72, inciso VIII, e 74, inciso III, alínea ―f‖, da Lei
+fundamento nos arts. 72, inciso VIII, e 74, inciso III, alínea “f”, da Lei
 Federal nº 14.133/2021, considerando a regular instrução do processo
 administrativo, a justificativa da contratação, a razão da escolha da
 contratada, a justificativa do preço, a disponibilidade orçamentária e o
@@ -60,11 +60,11 @@ Previdenciárias do Estado e dos Municípios – APEPREV.
 CNPJ: 05.763.089/0001-61.
 Objeto: Contratação de 01 (uma) inscrição para participação da
 servidora Lucileia Maria Casanova Dircksen, Supervisora da
-PREVICAMP, no Workshop ―Da Aposentadoria ao COMPREV‖,
+PREVICAMP, no Workshop “Da Aposentadoria ao COMPREV”,
 promovido pela APEPREV, a ser realizado nos dias 16, 17 e 18 de
 novembro de 2026, em Curitiba/PR.
 Valor total: R$ 1.850,00 (um mil, oitocentos e cinquenta reais).
-Fundamento legal: Art. 74, inciso III, alínea ―f‖, da Lei Federal nº
+Fundamento legal: Art. 74, inciso III, alínea “f”, da Lei Federal nº
 14.133/2021.
 Determino a adoção das providências necessárias à formalização da
 contratação, à emissão do empenho e à publicidade legal, observados

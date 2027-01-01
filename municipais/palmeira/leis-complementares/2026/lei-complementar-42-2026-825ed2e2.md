@@ -51,7 +51,7 @@ Lei:
 Art. 1º A Lei Complementar nº14, de 12 de dezembro de 2019, passa
 a vigorar acrescido do seguinte art. 21, XVI, XVII, XVIII, §§ 15, 16 e
 17:
-―Art. 21
+“Art. 21
 XVI – Setor Especial de Uso e Ocupação do Solo 1;
 XVII – Setor Especial de Uso e Ocupação do Solo 2;
 XVIII – Setor Especial de Uso e Ocupação do Solo 3.

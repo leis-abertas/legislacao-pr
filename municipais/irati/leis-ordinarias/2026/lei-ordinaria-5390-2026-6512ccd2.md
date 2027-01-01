@@ -70,17 +70,17 @@ legais, SANCIONO a seguinte Lei:
 DECRETA
 Art. 1º - O inciso VI do art. 6º da Lei Municipal nº 5.136, de 27 de
 junho de 2024, passa a vigorar com a seguinte redação:
-―Art. 6º (...)
+“Art. 6º (...)
 VI – tenha sido expedido pelo Juízo da Vara da Infância e da
 Juventude da Comarca termo de guarda provisória em favor da família
 extensa e/ou ampliada ou da pessoa com a qual a criança ou
 adolescente mantenha laço afetivo, que constitua fundamento para sua
-inclusão no Programa.‖
+inclusão no Programa.”
 Art. 2º - O art. 7º da Lei Municipal nº 5.136, de 27 de junho de 2024,
 passa a vigorar com a seguinte redação:
-―Art. 7º - O subsídio financeiro será concedido ao responsável pela
+“Art. 7º - O subsídio financeiro será concedido ao responsável pela
 guarda provisória da criança e/ou do adolescente, no âmbito do
-Programa de ‗Guarda Subsidiada Provisória‘, enquanto perdurar a
+Programa de ‘Guarda Subsidiada Provisória’, enquanto perdurar a
 medida judicial de guarda provisória que fundamentou a inclusão no
 Programa, observados o período de concessão, as condições e os
 demais requisitos estabelecidos nesta Lei e em seu regulamento.
@@ -117,10 +117,10 @@ regulamento;
 descumprimento de qualquer das condições estabelecidas nesta Lei ou
 em seu regulamento, até que sejam apurados os fatos que motivaram o
 bloqueio, mediante análise e acompanhamento da equipe técnica de
-referência.‖
+referência.”
 Art. 3º - Fica acrescido à Lei Municipal nº 5.136, de 27 de junho de
 2024, o art. 7º-A, com a seguinte redação:
-―Art. 7º-A. Sem prejuízo das hipóteses previstas no art. 7º desta Lei, o
+“Art. 7º-A. Sem prejuízo das hipóteses previstas no art. 7º desta Lei, o
 subsídio financeiro será cessado quando ocorrer qualquer das
 seguintes situações:
 I – revogação, substituição ou encerramento da guarda provisória que
@@ -146,7 +146,7 @@ Secretaria Municipal responsável pela execução do Programa, com
 fundamento nas informações oficiais encaminhadas pelo Juízo
 competente, nos registros de acompanhamento da equipe técnica de
 referência ou na manifestação do responsável pela guarda, conforme o
-caso.‖
+caso.”
 
 O CONSELHO MUNICIPAL DE PROTEÇÃO E BEM-ESTAR
 ANIMAL – COMBEA, do Município de Irati, Estado do Paraná, no
@@ -166,12 +166,12 @@ nova indicação da instituição;
 RESOLVE:
 Art. 1º - Fica retificada a referência à data da reunião plenária
 constante dos considerandos da Resolução nº 001/2026 – COMBEA,
-para que onde se lê ―18 de maio de 2023‖ passe a constar ―18 de maio
-de 2026‖, conforme registro na Ata nº 04.
+para que onde se lê “18 de maio de 2023” passe a constar “18 de maio
+de 2026”, conforme registro na Ata nº 04.
 Art. 2º - O inciso V do art. 2º da Resolução nº 001/2026 – COMBEA
 passa a vigorar com a seguinte redação:
-―V – Representante da Faculdade São Vicente – Campus Irati: Elisa
-Srtoberg Schultz.‖
+“V – Representante da Faculdade São Vicente – Campus Irati: Elisa
+Srtoberg Schultz.”
 Art. 3º - Permanecem inalteradas as demais disposições da Resolução
 nº 001/2026 – COMBEA.
 Art. 4º - Esta Resolução entra em vigor na data de sua publicação.

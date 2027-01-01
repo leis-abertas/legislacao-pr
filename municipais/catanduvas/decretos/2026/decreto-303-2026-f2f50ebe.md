@@ -30,7 +30,7 @@ outras providências.
 O Prefeito do Município de Catanduvas Estado do Paraná, no uso de
 sua função e de suas atribuições legais,
 
-Parágrafo primeiro: Inciso II, produto do ―Excesso de Arrecadação‖
+Parágrafo primeiro: Inciso II, produto do “Excesso de Arrecadação”
 da seguinte fonte de recursos:
 Alínea da Receita
 

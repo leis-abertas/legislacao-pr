@@ -30,7 +30,7 @@ PARANÁ, aprovou e eu PREFEITO MUNICIPAL, sanciono a
 seguinte lei complementar:
 Art. 1º A Lei Complementar nº 167, de 12 de março de 2024, passa a
 vigorar com o seguinte texto:
-―Art. 6° [...]
+“Art. 6° [...]
 II. ÁREAS DE PRESERVAÇÃO PERMANENTE (APP) – São
 faixas localizadas no interior das macrozona Urbana Ambiental,
 especialmente protegidas, pública ou privada, cobertas por vegetação,
@@ -70,17 +70,17 @@ privativos deverão ser separadas na área edificável do Condomínio ou
 Loteamento Fechado por Via Local Interna de 6,00 metros de largura,
 com livre acesso para brigada de incêndios, com vias que se
 interliguem e áreas de manobra conforme Lei Estadual 15.616 de
-04/09/2007.‖
+04/09/2007.”
 Art. 2º A Lei Complementar nº 166, de 05 de março de 2024, passa a
 vigorar com o seguinte texto:
-―Art. 17º [...]
+“Art. 17º [...]
 § 1º. O raio mínimo das vias que circundam o perímetro das áreas de
 fundos de vale será de 70,00m (setenta metros), considerada a borda
 adjacente a estas áreas.
 § 2º - Quando localizadas em espaços privativos de condomínio e
 loteamentos fechados poderá ter largura mínima de 6,00 metros com
 livre acesso para brigada de incêndios, com vias que se interliguem e
-áreas de manobra conforme Lei Estadual 15.616 de 04/09/2007.‖
+áreas de manobra conforme Lei Estadual 15.616 de 04/09/2007.”
 Art. 3º Esta Lei Complementar entra em vigor na data de sua
 publicação.
 

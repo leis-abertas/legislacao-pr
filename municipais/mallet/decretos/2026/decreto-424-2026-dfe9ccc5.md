@@ -21,13 +21,13 @@ baixado_em: 2026-10-15
 DECRETO N.º 424/2026
 
 Autorizo a contratação direta, por inexigibilidade de licitação, com
-fundamento no art. 74, inciso III, alínea ―f‖, e § 3º, da Lei Federal nº
+fundamento no art. 74, inciso III, alínea “f”, e § 3º, da Lei Federal nº
 14.133/2021, bem como no art. 72, inciso VIII, da mesma Lei, a favor
 da empresa UNICURSOS CAPACITACAO E TREINAMENTOS
 LTDA, devidamente inscrita no CNPJ sob o nº 19.949.769/0001-89,
 para à participação de agentes públicos da Câmara Municipal de
-Mandaguari no curso ―Controle Externo e Fiscalização das
-Políticas Públicas e Serviços Públicos Municipais‖, conforme
+Mandaguari no curso “Controle Externo e Fiscalização das
+Políticas Públicas e Serviços Públicos Municipais”, conforme
 documentação constante no Processo Administrativo de Contratação
 Pública nº 033/2026.
 Valor total da contratação: R$ 6.570,00 (seis mil quinhentos e setenta

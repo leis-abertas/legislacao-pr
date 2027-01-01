@@ -205,7 +205,7 @@ Orçamentárias e PPA – Plano Plurianual de Investimentos considerando o cumpr
 Informações Municipais - Acompanhamento Mensal) do Tribunal de Contas do Estado Paraná, especificamente com referência ao Módulo
 Planejamento.
 Art. 6º - Esta Lei entrará em vigor na data de sua publicação.
-―Paço Municipal 27 de Maio‖
+“Paço Municipal 27 de Maio”
 Corumbataí do Sul/PR, em 09 de outubro de 2026.
 ALEXANDRE DONATO
 Prefeito Municipal

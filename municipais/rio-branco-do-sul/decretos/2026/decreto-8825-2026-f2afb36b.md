@@ -27,7 +27,7 @@ deficiência,
 mobilidade
 reduzida
 ou
-necessidades específicas de saúde.‖
+necessidades específicas de saúde.”
 AILTON LUIZ NODARY, PREFEITO DO MUNICÍPIO DE
 RIO BRANCO DO SUL, ESTADO DO PARANÁ, no uso de suas
 atribuições legais,

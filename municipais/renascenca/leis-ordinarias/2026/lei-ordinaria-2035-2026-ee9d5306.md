@@ -34,7 +34,7 @@ TRADIÇÕES
 GAÚCHAS
 JOÃO
 CARLOS
-D‘AVILA e dá outras providências.
+D’AVILA e dá outras providências.
 
 FABIELI MANFREDI
 Prefeita Municipal

@@ -19,10 +19,10 @@ baixado_em: 2026-10-15
 # DECRETO Nº 85 DE 14 DE OUTUBRO DE 2026
 
 DECRETO Nº 85 DE 14 DE OUTUBRO DE 2026
-―Autoriza o Executivo Municipal a abrir junto ao
+“Autoriza o Executivo Municipal a abrir junto ao
 orçamento geral do corrente ano, Crédito Adicional
 Suplementar no valor de R$ 1.750.000,00 (um
-milhão, setecentos e cinquenta mil reais).‖
+milhão, setecentos e cinquenta mil reais).”
 Helder Luiz Lazarotto, Prefeito do Município de Colombo, Estado
 do Paraná, usando de suas atribuições legais, com base na Lei Federal
 nº 4.320/64, na Lei Municipal nº1.882/2025 decreta,

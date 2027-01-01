@@ -29,7 +29,7 @@ de acordo com o que dispõe o artigo 69, IV da Lei Orgânica
 Municipal, sanciono a seguinte Lei:
 Art. 1º Altera o artigo 4º da Lei Municipal nº 2.242/2021 passando o
 referido artigo a vigorar com a seguinte redação:
-―Art. 4° O Conselho Municipal dos Direitos da Mulher - CMDM será
+“Art. 4° O Conselho Municipal dos Direitos da Mulher - CMDM será
 composto por 14 (quatorze) membros titulares e seus respectivos
 suplentes, dos quais 50 % (cinquenta por cento) representando o poder
 público e 50% (cinquenta por cento) a sociedade civil, conforme
@@ -75,7 +75,7 @@ www.diariomunicipal.com.br/amp
 
 Paraná , 15 de Outubro de 2026 • Diário Oficial dos Municípios do Paraná • ANO XV | Nº 3637
 seus conhecimentos e experiências proﬁssionais ou de vida, possam
-contribuir para a discussão dos assuntos em exame.‖
+contribuir para a discussão dos assuntos em exame.”
 Art. 2º Esta Lei entra em vigor na data de sua publicação, revogadas
 as disposições em contrário.
 GABINETE DO PREFEITO MUNICIPAL DE ALMIRANTE
